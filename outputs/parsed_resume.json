@@ -1,0 +1,53 @@
+{
+    "name": "Jason Miller",
+    "email": "email@email.com",
+    "phone": "3868683442",
+    "skills": [
+        "Warehouse Sanitation",
+        "Commercial Driver's License",
+        "Packing",
+        "Picking",
+        "Counting",
+        "Record Keeping",
+        "Cleaning Equipment",
+        "Inventory Management",
+        "Kaizen Events",
+        "Gemba walks",
+        "5S",
+        "Shipping",
+        "Kanban system",
+        "Mathematics",
+        "Deep Sanitation Practices",
+        "Warehousing Operations",
+        "Logistics and Distribution Practices",
+        "Inventory Systems",
+        "Supply Chain Principles",
+        "Supply Chain Management"
+    ],
+    "experience": [
+        {
+            "company": "Amazon",
+            "role": "Amazon Warehouse Associate",
+            "years": "January 2021 \u2014 July 2022"
+        },
+        {
+            "company": "Dunrea Laboratories",
+            "role": "Laboratory Inventory Assistant",
+            "years": "January 2019 \u2014 December 2020"
+        }
+    ],
+    "education": [
+        {
+            "degree": "Associates Degree in Logistics and Supply Chain Fundamentals",
+            "institution": "Atlanta Technical College"
+        },
+        {
+            "degree": "Online Graduate Certificate in Warehousing & Supply Chain Management",
+            "institution": "Southern New Hampshire University (SNHU)"
+        },
+        {
+            "degree": "Warehousing, Operations, and Disposal Course",
+            "institution": "Graduate School USA"
+        }
+    ]
+}
